@@ -218,7 +218,14 @@ The web interface works on all modern browsers:
 
 ## License
 
-This project is open source and available for educational and commercial use.
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
+The MIT License is a permissive open-source license that allows you to:
+- ✅ Use this software for any purpose
+- ✅ Copy, modify, and distribute the software
+- ✅ Use in commercial projects
+
+The only requirement is to include the license notice with distributions.
 
 ## Author
 
