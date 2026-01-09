@@ -1,28 +1,32 @@
 # Task Manager API
 
-Basit bir Spring Boot To-Do backend'i. In-memory (volatile) saklama ile temel CRUD uç noktalarını sağlar.
+A simple Spring Boot To-Do backend. Provides basic CRUD endpoints with in-memory (volatile) storage.
 
-## Gereksinimler
-- Java 17
+## Requirements
+
+- Java 21
 - Maven 3.8+
 
-## Çalıştırma
+## Running the Application
+
 ```bash
 mvn spring-boot:run
 ```
 
-## HTTP Uç Noktaları
-- `GET /tasks` — tüm görevleri listele
-- `GET /tasks/{id}` — tek görevi getir
-- `POST /tasks` — yeni görev oluştur
-  - Örnek gövde:
-  ```json
-  {"title":"alışveriş","description":"süt al","status":"PENDING"}
-  ```
-- `PUT /tasks/{id}` — görevi güncelle
-- `DELETE /tasks/{id}` — görevi sil
+## HTTP Endpoints
 
-## Notlar
-- `status` alanı: `PENDING`, `IN_PROGRESS`, `DONE`
-- Veri kalıcı değildir; uygulama yeniden başlatıldığında temizlenir.
-- Validation: `title` boş olamaz.
+- `GET /tasks` — list all tasks
+- `GET /tasks/{id}` — get a single task
+- `POST /tasks` — create a new task
+  - Example body:
+  ```json
+  { "title": "shopping", "description": "buy milk", "status": "PENDING" }
+  ```
+- `PUT /tasks/{id}` — update a task
+- `DELETE /tasks/{id}` — delete a task
+
+## Notes
+
+- `status` field: `PENDING`, `IN_PROGRESS`, `DONE`
+- Data is not persistent; it will be cleared when the application is restarted.
+- Validation: `title` cannot be empty.
